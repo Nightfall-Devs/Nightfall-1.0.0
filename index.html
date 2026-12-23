@@ -9,10 +9,10 @@
 .landing{min-height:100vh;min-height:100svh;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 45%,#111 0%,#080808 43%,#020202 100%)}.landing:before,.landing:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}.landing:before{background:radial-gradient(ellipse at 18% 22%,#ffffff0a 0%,transparent 34%),radial-gradient(ellipse at 82% 68%,#ffffff0b 0%,transparent 38%),linear-gradient(115deg,transparent 15%,#ffffff05 48%,transparent 78%);filter:blur(22px)}.landing:after{background:radial-gradient(ellipse at center,transparent 28%,#00000055 100%),repeating-linear-gradient(0deg,transparent 0 3px,#ffffff03 4px)}
 .space{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 30%,#0008 100%)}
 #meteors{position:absolute;inset:0;overflow:hidden;opacity:1}
-.meteor{position:absolute;top:var(--top);left:var(--left);width:var(--length);height:1px;border-radius:50%;opacity:0;transform:rotate(-35deg);transform-origin:left center;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.9) 1%,rgba(255,255,255,.52) 12%,rgba(255,255,255,.16) 48%,transparent 100%);filter:drop-shadow(0 0 2px #ffffff70);animation:comet-flight var(--duration) linear var(--delay) infinite}
-.meteor:before{content:"";position:absolute;left:0;top:-1px;width:5px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 5px 2px #fff,0 0 15px 4px #ffffff80}
-.meteor:after{content:"";position:absolute;left:4px;top:0;width:var(--length);height:1px;background:linear-gradient(90deg,#fff8,transparent);filter:blur(2px)}
-@keyframes comet-flight{0%{opacity:0;transform:translate3d(0,0,0) rotate(-35deg) scaleX(.7)}5%{opacity:.95}14%{opacity:.85;transform:translate3d(-14vw,18vh,0) rotate(-35deg) scaleX(1)}22%,100%{opacity:0;transform:translate3d(-70vw,88vh,0) rotate(-35deg) scaleX(1.08)}}
+.meteor{position:absolute;top:var(--top);left:110%;width:var(--length);height:1px;border-radius:50%;opacity:0;transform:translate3d(0,0,0) rotate(-35deg);transform-origin:left center;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.9) 2%,rgba(255,255,255,.48) 16%,rgba(255,255,255,.13) 58%,transparent 100%);filter:drop-shadow(0 0 2px #ffffff70);animation:comet-flight 12s linear var(--delay) infinite}
+.meteor:before{content:"";position:absolute;left:0;top:-1px;width:4px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 5px 2px #fff,0 0 13px 3px #ffffff75}
+.meteor:after{content:"";position:absolute;left:3px;top:0;width:var(--length);height:1px;background:linear-gradient(90deg,#fff6,transparent);filter:blur(2px)}
+@keyframes comet-flight{0%{opacity:0;transform:translate3d(0,0,0) rotate(-35deg)}4%{opacity:.9}78%{opacity:.82;transform:translate3d(-135vw,94.5vh,0) rotate(-35deg)}100%{opacity:0;transform:translate3d(-135vw,94.5vh,0) rotate(-35deg)}}
 .topbar,.bottombar{position:relative;z-index:2;width:100%;min-height:76px;padding:0 clamp(22px,5vw,76px);display:flex;align-items:center;justify-content:space-between;border-color:#ffffff12;border-style:solid;font:10px "DM Mono",monospace;letter-spacing:.13em}.topbar{border-width:0 0 1px}.bottombar{border-width:1px 0 0;margin-top:auto;min-height:70px}
 .brand{display:block;font:800 16px Manrope,sans-serif;letter-spacing:-.06em}.orbit{display:none}
 
@@ -23,14 +23,14 @@ h1{margin:0;font-size:clamp(64px,11vw,144px);line-height:1.2;padding:0 0 .12em;l
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
 </style></head><body>
 <main class="landing"><div class="space" aria-hidden="true"><div id="meteors">
-<span class="meteor" style="--top:8%;--left:83%;--length:210px;--duration:8.5s;--delay:-2s"></span>
-<span class="meteor" style="--top:19%;--left:68%;--length:155px;--duration:10s;--delay:-7s"></span>
-<span class="meteor" style="--top:31%;--left:96%;--length:185px;--duration:9.5s;--delay:-4.5s"></span>
-<span class="meteor" style="--top:3%;--left:48%;--length:130px;--duration:11s;--delay:-8s"></span>
-<span class="meteor" style="--top:43%;--left:91%;--length:240px;--duration:12s;--delay:-5s"></span>
-<span class="meteor" style="--top:15%;--left:31%;--length:170px;--duration:9s;--delay:-1s"></span>
-<span class="meteor" style="--top:55%;--left:76%;--length:145px;--duration:10.5s;--delay:-9s"></span>
-<span class="meteor" style="--top:25%;--left:53%;--length:195px;--duration:13s;--delay:-6s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
+<span class="meteor" style="--top:5%;--length:175px;--delay:0s"></span>
 </div></div>
 <header class="topbar"><a class="brand" href="./" aria-label="Nightfall home">NIGHTFALL</a></header>
 <section class="hero" id="about" aria-label="Nightfall"><h1>Nightfall<span class="period">.</span></h1></section>
