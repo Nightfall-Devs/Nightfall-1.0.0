@@ -1,14 +1,28 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#05070d" />
-    <meta name="description" content="Nightfall — a world beyond the ordinary." />
-    <title>Nightfall</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505"><meta name="description" content="Nightfall — a world beyond the ordinary.">
+<title>Nightfall</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+*{box-sizing:border-box}html,body{margin:0;min-width:320px;min-height:100%;width:100%}body{min-height:100vh;background:#050505;color:#f5f5f5;font-family:Manrope,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+.landing{min-height:100vh;min-height:100svh;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 48%,#101010 0%,#080808 42%,#030303 82%)}
+.space{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}.stars{position:absolute;inset:0;background-image:radial-gradient(1px 1px at 8% 18%,#ffffffaa 99%,transparent),radial-gradient(1px 1px at 22% 72%,#ffffffaa 99%,transparent),radial-gradient(1.5px 1.5px at 37% 28%,#ffffffaa 99%,transparent),radial-gradient(1px 1px at 58% 12%,#ffffff99 99%,transparent),radial-gradient(1px 1px at 72% 64%,#ffffffaa 99%,transparent),radial-gradient(1.5px 1.5px at 89% 31%,#ffffffaa 99%,transparent),radial-gradient(1px 1px at 82% 84%,#ffffff99 99%,transparent);background-size:390px 310px;opacity:.75}
+.meteor{position:absolute;top:-18%;left:var(--left);width:var(--length);height:1px;opacity:0;transform:rotate(43deg);background:linear-gradient(90deg,transparent,#ffffff66 38%,#fff 100%);box-shadow:0 0 9px 1px #ffffff66;animation:fall var(--duration) linear var(--delay) infinite}.meteor:after{content:"";position:absolute;right:0;top:-1px;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 10px 2px #fff}
+@keyframes fall{0%{opacity:0;transform:translate3d(0,0,0) rotate(43deg)}5%{opacity:.9}18%,100%{opacity:0;transform:translate3d(-42vw,65vh,0) rotate(43deg)}}
+.glow{position:absolute;width:70vw;height:34vw;min-height:260px;left:15%;bottom:-26%;border-radius:50%;background:#777;filter:blur(110px);opacity:.13}
+.topbar,.bottombar{width:100%;min-height:76px;padding:0 clamp(22px,5vw,76px);display:flex;align-items:center;justify-content:space-between;border-color:#ffffff12;border-style:solid;font:10px "DM Mono",monospace;letter-spacing:.13em}.topbar{border-width:0 0 1px}.bottombar{border-width:1px 0 0;margin-top:auto;min-height:70px}
+.brand{width:30px;height:30px;display:grid;place-items:center;position:relative;font:800 15px Manrope,sans-serif}.orbit{position:absolute;inset:0;border:1px solid #d8d8d870;border-radius:50%;transform:rotate(-35deg) scaleX(.68)}
+.actions{display:flex;align-items:center;gap:clamp(18px,3vw,38px)}.actions a{display:flex;align-items:center;gap:5px;color:#b5b5b5;transition:color .2s}.actions a:hover{color:#fff}
+.hero{flex:1;min-height:440px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 20px 90px}.kicker{display:flex;align-items:center;gap:13px;color:#a5a5a5;font:9px "DM Mono",monospace;letter-spacing:.27em}.kicker span{width:25px;height:1px;background:#a0a0a0;opacity:.6}
+h1{margin:25px 0 12px;font-size:clamp(64px,11vw,144px);line-height:.98;letter-spacing:-.085em;font-weight:500;background:linear-gradient(180deg,#fff 12%,#d0d0d0 65%,#777 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 12px 70px #ffffff0d}.period{color:#eee;-webkit-text-fill-color:#eee}
+.subtitle{margin:14px 0 0;color:#b0b0b0;font-size:clamp(13px,1.5vw,16px);font-weight:300;letter-spacing:.035em}.rule{margin-top:39px;width:76px;height:1px;background:#ffffff24;display:flex;justify-content:center}.rule span{width:20px;height:1px;background:#d8d8d8;box-shadow:0 0 10px #d8d8d8}.coords{margin:17px 0 0;color:#777;font:9px "DM Mono",monospace;letter-spacing:.2em}.copyright{color:#858585}.version{color:#666}
+@media(max-width:620px){.topbar,.bottombar{min-height:66px;padding-inline:20px}.actions{gap:16px;font-size:9px}.hero{min-height:420px;padding-bottom:65px}.kicker{font-size:8px;letter-spacing:.17em;gap:8px}.kicker span{width:15px}.bottombar{min-height:66px}.copyright,.version{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style></head><body>
+<main class="landing"><div class="space" aria-hidden="true"><div class="stars"></div><div id="meteors"></div><div class="glow"></div></div>
+<header class="topbar"><a class="brand" href="./" aria-label="Nightfall home"><span class="orbit"></span><span>N</span></a><nav class="actions" aria-label="Main navigation"><a href="#about">ABOUT ↗</a><a href="https://github.com/Nightfall-Devs/nightfall-1.0.0" target="_blank" rel="noreferrer">GITHUB ↗</a></nav></header>
+<section class="hero" id="about" aria-label="Nightfall"><div class="kicker"><span></span> THE NEXT CHAPTER BEGINS <span></span></div><h1>Nightfall<span class="period">.</span></h1><p class="subtitle">A little further beyond the ordinary.</p><div class="rule"><span></span></div><p class="coords">34° N&nbsp; · &nbsp;INTO THE UNKNOWN</p></section>
+<footer class="bottombar"><span class="copyright">© NIGHTFALL 2026</span><span class="version">VERSION 1.0.0</span></footer></main>
+<script>(()=>{const root=document.getElementById('meteors');for(let i=0;i<22;i++){const el=document.createElement('span');el.className='meteor';el.style.setProperty('--left',((i*47+9)%100)+'%');el.style.setProperty('--delay',((i*1.17)%13)+'s');el.style.setProperty('--duration',(5+(i*7)%7)+'s');el.style.setProperty('--length',(70+(i*19)%100)+'px');root.appendChild(el)}})();</script>
+</body></html>
