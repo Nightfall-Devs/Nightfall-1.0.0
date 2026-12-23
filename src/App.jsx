@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 
 const meteors = Array.from({ length: 22 }, (_, i) => ({
   id: i,
@@ -34,7 +34,7 @@ export default function App() {
             GITHUB <ArrowUpRight size={13} />
           </a>
           <a className="github-icon" href="https://github.com/Nightfall-Devs/nightfall-1.0.0" target="_blank" rel="noreferrer" aria-label="GitHub repository">
-            <Github size={17} strokeWidth={1.7} />
+            <ArrowUpRight size={17} strokeWidth={1.7} />
           </a>
         </nav>
       </header>
